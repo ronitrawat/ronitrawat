@@ -5,11 +5,11 @@ M.Tech in Computer Science & Information Security @ NIT Warangal
 </h3>
 
 <p align="center">
-Software Developer • ASP.NET Core • Angular • AI Security • Open Source Enthusiast
+Software Developer • ASP.NET Core • Angular • AI Security 
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Software+Developer;ASP.NET+Core+Developer;Angular+Developer;AI+Security+Researcher;Open+Source+Contributor;Always+Learning+New+Things!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Software+Developer;ASP.NET+Core+Developer;Angular+Developer;AI+Security+Researcher;Always+Learning+New+Things!" />
 </p>
 
 ---
@@ -32,13 +32,9 @@ Software Developer • ASP.NET Core • Angular • AI Security • Open Source 
 🌱 Currently Learning
 
 - Open Source Contribution
-- Kubernetes
 - AI Agent Security
 - Advanced System Design
 
-🎯 Preparing for Software Engineering Placements
-
----
 
 # 🎯 Current Focus
 
@@ -209,7 +205,6 @@ Software Developer • ASP.NET Core • Angular • AI Security • Open Source 
 
 ```text
 ✔ Open Source Contribution
-✔ Kubernetes
 ✔ Microservices
 ✔ AI Agent Security
 ✔ System Design
