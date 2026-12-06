@@ -25,7 +25,6 @@ Software Developer • ASP.NET Core • Angular • AI Security
 - Backend Development
 - AI Security
 - System Design
-- Open Source
 - Full Stack Development
 
 
