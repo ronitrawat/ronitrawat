@@ -23,29 +23,13 @@ Software Developer • ASP.NET Core • Angular • AI Security
 💻 Passionate about
 
 - Backend Development
-- Cloud Computing
 - AI Security
 - System Design
 - Open Source
 - Full Stack Development
 
-🌱 Currently Learning
-
-- Open Source Contribution
-- AI Agent Security
-- Advanced System Design
 
 
-# 🎯 Current Focus
-
-- 🚀 Open Source Contributions
-- 🛡 AI Agent Firewall
-- ☁ Cloud Native Applications
-- ⚙ ASP.NET Core Web APIs
-- 🧠 Data Structures & Algorithms
-- 📚 Research in AI Security
-
----
 
 # 🌐 Connect With Me
 
